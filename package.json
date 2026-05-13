@@ -1,0 +1,49 @@
+{
+  "name": "mcp-server-js",
+  "version": "1.0.0",
+  "description": "Create MCP servers in JavaScript and TypeScript with a simple API.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts",
+    "dev": "tsup src/index.ts --watch",
+    "test": "tsx tests/server.test.ts",
+    "test:watch": "tsx --watch tests/server.test.ts",
+    "example:basic": "tsx examples/basic.ts",
+    "example:weather": "tsx examples/weather.ts",
+    "example:multi": "tsx examples/multi-tools.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.7.0",
+    "tsup": "^8.5.1",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai",
+    "typescript",
+    "javascript",
+    "agent",
+    "server"
+  ],
+  "license": "MIT",
+  "author": "MCP Team",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GuillaumeSere/mcp-server-js"
+  },
+  "bugs": {
+    "url": "https://github.com/GuillaumeSere/mcp-server-js/issues"
+  }
+}

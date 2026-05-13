@@ -1,0 +1,9 @@
+src/
+examples/
+tests/
+tsconfig.json
+*.ts
+!dist/**/*.d.ts
+.gitignore
+README.md
+.npmignore
